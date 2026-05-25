@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Cal+Sans&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+:root{
+  --primary:#2563eb;
+  --primary-dark: #1d4ed8;
+  --secondary:#0f172a;
+  --background:#f8fafc;
+  --card-bg:#ffffff;
+  --border:#dbeafe;
+  --text:#010508;
+  --muted:#94a3b8;
+  --danger:#dc2626;
+  --success:#16a34a;
+  --shadow:0 4px 12px rgba(0,0,0,0.08);
+  --blur:blur(16px);
+}
+body{
+  font-family:"Rubik", sans-serif;
+  background:var(--background);
+  color:var(--text);
+  min-height:100vh;
+  line-height:1.5;
+}
+button,
+input,
+select{
+  font-family:inherit;
+}
+a{
+  text-decoration:none;
+}

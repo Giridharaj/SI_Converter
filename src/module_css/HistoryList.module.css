@@ -1,0 +1,26 @@
+.historyContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.historyItem {
+  padding: 12px;
+  border-radius: 10px;
+  background: #f1f5f9;
+  border-left: 4px solid var(--primary);
+  font-size: 0.95rem;
+  color: var(--text);
+  transition: all 0.2s;
+}
+
+.historyItem:hover {
+  background: #e2e8f0;
+  transform: translateX(2px);
+}
+
+.empty {
+  color: var(--muted);
+  text-align: center;
+  padding: 1rem;
+}

@@ -1,0 +1,20 @@
+.resultBox {
+  margin-top: 1.5rem;
+  padding: 1.2rem;
+  border-radius: 12px;
+  background: #eff6ff;
+  border: 1px solid var(--border);
+}
+
+.resultLabel {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 0.3rem;
+}
+
+.resultValue {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--primary-dark);
+  word-break: break-word;
+}

@@ -1,0 +1,21 @@
+.presetGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.presetBtn {
+  padding: 10px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 0.9rem;
+}
+
+.presetBtn:hover {
+  background: #dbeafe;
+  border-color: var(--primary);
+}
